@@ -1,0 +1,1 @@
+{ "rewrites": [ { "source": "/pay", "destination": "/api/pay" }, { "source": "/paid", "destination": "/api/paid" } ] }
